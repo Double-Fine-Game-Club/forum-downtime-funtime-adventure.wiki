@@ -1,0 +1,11 @@
+Though we'll mostly be using the [GitHub contributors list](https://github.com/Double-Fine-Game-Club/forum-downtime-funtime-adventure/graphs/contributors) and issue comments for the game's credits, we'd still like to get a list of people who're interested in contributing and cobble together forum/IRC/github identities to make make communication a little easier.
+
+If anybody is keen on working on a particular aspect, please look through the [issue list](https://github.com/Double-Fine-Game-Club/forum-downtime-funtime-adventure/issues) and comment on the relevant ticket. If there's not one, make one! :D
+
+
+# People!
+* Cheeseness (also known as ValiantCheese)
+* Jennifer McMurray (known on forums as JenniBee, Jenni and Jennifer)
+* Feddlefew
+
+If you're not on here, feel free to add yourself!
