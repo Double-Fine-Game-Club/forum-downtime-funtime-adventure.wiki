@@ -6,3 +6,5 @@ If you wish to use any third-party works you have to ensure the following
 3. Clearly mention the source of any third parties in your pull request and reference the license.
 4. Try not to mix your own work and the third-party work if possible. For example, if you use an external library, it will be easier to update it at a later time when a new version with fixes comes out.
 5. If you need any assistance to figure things out, contact the development community here and we'll do our best to help out.
+
+*This came from the Bad Golf Community Edition Wiki.  For a list of people who contributed to the text of the original document, please see the relevant [Revisions page](https://github.com/Double-Fine-Game-Club/bad-golf-community-edition/wiki/Third-party-guidelines/_history).*
