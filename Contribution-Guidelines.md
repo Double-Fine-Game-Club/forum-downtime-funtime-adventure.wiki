@@ -9,7 +9,9 @@ Placeholder contributions are definitely welcome, so don't be afraid to contribu
 
 Likewise, any contribution made by a contributor should be made with the expectation that it may be worked on/improved by others. Don't be afraid to double up on something if you believe you have something of value to share, but also take the time to read/comment in relevant issue tickets/discussion and understand what others have worked on.
 
-Please understand that during the initial phase of this project, we're trying to keep a narrow focus and our scope in check. We are mostly aiming to have a simple game with a conversation between a hero and a villain, where the hero tries to keep the villain monologuing long enough to escape a death trap. We're discussing how the game will work in the [Story thread on the issue tracker](https://github.com/Double-Fine-Game-Club/forum-downtime-funtime-adventure/issues/1).  Feel free to suggest your ideas there.  The ideas that come from that will be added to the [game design notes](design-notes). After that's done, anything that doesn't fit within that should be added to the [Longer Term Ideas](longer-term-ideas) page to be addressed once we have achieved our early goals.
+Please understand that during the initial phase of this project, we're trying to keep a narrow focus and our scope in check. We are mostly aiming to have a simple game with a conversation between a hero and a villain, where the hero tries to keep the villain monologuing long enough to escape a death trap. 
+
+We're discussing how the game will work in the [Story thread on the issue tracker](https://github.com/Double-Fine-Game-Club/forum-downtime-funtime-adventure/issues/1).  Feel free to suggest your ideas there.  The ideas that come from that will be added to the [game design notes](design-notes). After that's done, anything that doesn't fit within that should be added to the [Longer Term Ideas](longer-term-ideas) page to be addressed once we have achieved our early goals.
 
 When committing, please be descriptive in commit messages!
 
