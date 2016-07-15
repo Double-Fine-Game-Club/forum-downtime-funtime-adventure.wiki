@@ -14,3 +14,5 @@ Development Notes
 * [Folder Structure and Naming Conventions](folder-structure-and-naming-conventions)
 * [How to Git](how-to-git)
 * [Third party guidelines](Third-party-guidelines)
+
+*This came from the Bad Golf Community Edition Wiki.  For a list of people who contributed to the text of the original document, please see the relevant [Revisions page](https://github.com/Double-Fine-Game-Club/bad-golf-community-edition/wiki/Home/_history).*
