@@ -9,3 +9,5 @@ If anybody is keen on working on a particular aspect, please look through the [i
 * Feddlefew
 
 If you're not on here, feel free to add yourself!
+
+*This came from the Bad Golf Community Edition Wiki.  For a list of people who contributed to the text of the original document, please see the relevant [Revisions page](https://github.com/Double-Fine-Game-Club/bad-golf-community-edition/wiki/contributor-roster/_history).*
