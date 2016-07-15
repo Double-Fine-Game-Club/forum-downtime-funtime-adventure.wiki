@@ -17,7 +17,7 @@ When committing, please be descriptive in commit messages!
 
 # Licence Requirements
 
-This game is licensed under [CC BY-NC](https://creativecommons.org/licenses/by-nc/3.0/) seems the best match. Please read and understand these. If you're not comfortable with this licencing, please avoid contributing directly to the project (by all means offer feedback and participate in discussion though!).
+This game is licensed under [CC BY-NC](https://creativecommons.org/licenses/by-nc/3.0/). Please read and understand these. If you're not comfortable with this licencing, please avoid contributing directly to the project (by all means offer feedback and participate in discussion though!).
 
 *This means we will have to be doubly careful to avoid using externally sourced assets or code which have incompatible licences, and clearly label anything that that is sourced externally along with its own specific licence details.*
 
