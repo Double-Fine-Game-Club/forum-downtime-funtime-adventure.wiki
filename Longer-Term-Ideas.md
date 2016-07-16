@@ -9,4 +9,4 @@ Feel free to add stuff!
 * Multiple protagonists/villains
 * animated intro/outro(s)
 
-*This came from the Bad Golf Community Edition Wiki.  For a list of people who contributed to the text of the original document, please see the relevant [Revisions page](https://github.com/Double-Fine-Game-Club/bad-golf-community-edition/wiki/longer-term-ideas/_history).*
+*Portions of this document came from the Bad Golf Community Edition Wiki.  For a list of people who contributed to the text of the original document, please see the relevant [Revisions page](https://github.com/Double-Fine-Game-Club/bad-golf-community-edition/wiki/longer-term-ideas/_history).*
