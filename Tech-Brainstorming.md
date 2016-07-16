@@ -2,8 +2,8 @@ This page is for gathering notes and resources about possible tech that we could
 
 Before suggesting something, please be aware of the terms of the licence and whether or not it can be shared publicly here on GitHub.
 
-
 # Engine
-* Godot
+* Godot (https://godotengine.org)
+* Framework - godot_pointandclickadv - (https://github.com/StraToN/godot_pointandclickadv)
 
-*This came from the Bad Golf Community Edition Wiki.  For a list of people who contributed to the text of the original document, please see the relevant [Revisions page](https://github.com/Double-Fine-Game-Club/bad-golf-community-edition/wiki/Tech-Brainstorming/_history).*
+*Portions of this document came from the Bad Golf Community Edition Wiki.  For a list of people who contributed to the text of the original document, please see the relevant [Revisions page](https://github.com/Double-Fine-Game-Club/bad-golf-community-edition/wiki/Tech-Brainstorming/_history).*
