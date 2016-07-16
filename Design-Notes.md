@@ -1,4 +1,4 @@
-The project aims to create a point and click adventure game where a hero tries to keep a villain monologuing long enough to escape from a death trap.
+The project aims to create a point and click adventure game where a hero tries to keep a villain monologuing long enough to escape from a death trap.  We're aiming to keep the scope small for now, so that a completable game can be made from the project.  If you'd like to suggest anything that's out of scope for the first part of the project, please feel free to add them to the [longer term ideas](longer-term-ideas).
 
 # Main plot
 * A supervillain named Frontiersman, who is themed after the American frontier (or the Old West), traps his arch nemesis Lemming Woman.
