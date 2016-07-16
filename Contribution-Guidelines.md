@@ -25,4 +25,4 @@ This game is licensed under [CC BY-NC](https://creativecommons.org/licenses/by-n
 
 We also make use of several assets and libraries sourced from outside our contributing community which use alternative licences which allow us to include them in the game and distribute them as a part of this source repository. Details of these can currently be found [here](../issues/12)
 
-*This came from the Bad Golf Community Edition Wiki.  For a list of people who contributed to the text of the original document, please see the relevant [Revisions page](https://github.com/Double-Fine-Game-Club/bad-golf-community-edition/wiki/Contribution-Guidelines/_history).*
+*Portions of this document came from the Bad Golf Community Edition Wiki.  For a list of people who contributed to the text of the original document, please see the relevant [Revisions page](https://github.com/Double-Fine-Game-Club/bad-golf-community-edition/wiki/Contribution-Guidelines/_history).*
