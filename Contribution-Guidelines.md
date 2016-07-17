@@ -9,8 +9,6 @@ Placeholder contributions are definitely welcome, so don't be afraid to contribu
 
 Likewise, any contribution made by a contributor should be made with the expectation that it may be worked on/improved by others. Don't be afraid to double up on something if you believe you have something of value to share, but also take the time to read/comment in relevant issue tickets/discussion and understand what others have worked on.
 
-Please understand that during the initial phase of this project, we're trying to keep a narrow focus and our scope in check. We are mostly aiming to have a simple game with a conversation between a hero and a villain, where the hero tries to keep the villain monologuing long enough to escape a death trap. 
-
 We're discussing how the game will work through the [issue tracker](https://github.com/Double-Fine-Game-Club/forum-downtime-funtime-adventure/issues/).  Feel free to suggest your ideas there.  Please understand that during the initial phase of this project, we're trying to keep a narrow focus and our scope in check. We are mostly aiming to go by the [game design notes](design-notes). Anything that doesn't fit within that should be added to the Longer Term Ideas page to be addressed once we have achieved our early goals.
 
 When committing, please be descriptive in commit messages!
