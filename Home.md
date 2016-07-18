@@ -2,6 +2,7 @@ Welcome to the forum-downtime-funtime-adventure wiki!
 
 Game Design
 * [Design Notes](design-notes)
+* [Work In Progress Artwork]
 * [Tech Brainstorming](tech-brainstorming)
 * [Longer Term Ideas](longer-term-ideas)
 
