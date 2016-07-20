@@ -3,6 +3,7 @@ The project aims to create a point and click adventure game where a hero tries t
 # Main plot
 * A supervillain named Frontiersman, who is themed after the American frontier (or the Old West), traps his arch nemesis Lemming Woman.
 * Lemming Woman has no superpowers, so she has to use her wits to get out of the situation.
+* Frontiersman plans to use a satellite to brainwash everyone on Earth to get them to attend his deadly tourist trap.
 
 # Gameplay
 * There will be a dialog tree where Lemming Woman has to say the right thing to keep Frontiersman monologueing.
