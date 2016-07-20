@@ -2,7 +2,7 @@ Welcome to the forum-downtime-funtime-adventure wiki!
 
 Game Design
 * [Design Notes](design-notes)
-* [Puzzle Dependency Charts](puzzle-dependency-charts]
+* [Puzzle Dependency Charts](puzzle-dependency-charts)
 * [Work In Progress Artwork](wip-artwork)
 * [Tech Brainstorming](tech-brainstorming)
 * [Longer Term Ideas](longer-term-ideas)
