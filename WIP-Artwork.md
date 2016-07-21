@@ -10,4 +10,4 @@ Mecha Paul Bunyan (secondary villain):
 ![Mecha Paul Bunyan](https://github.com/Double-Fine-Game-Club/forum-downtime-funtime-adventure-assets/blob/master/Artwork/JenniBee/MechaBunyan/MechaBunion.png)
 
 Background Art:  
-![Background art](https://github.com/Double-Fine-Game-Club/forum-downtime-funtime-adventure/blob/master/Assets/rooms/steeltrap/bg.jpg)
+![Background art](https://github.com/Double-Fine-Game-Club/forum-downtime-funtime-adventure-assets/blob/master/Artwork/JenniBee/SteelTrapBackground/bg.jpg)
