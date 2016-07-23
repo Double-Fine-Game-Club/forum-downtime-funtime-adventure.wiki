@@ -3,6 +3,7 @@ The new forum should be coming in the next few days, so it's time to focus on ge
 Partially finished, but still needs attention:  
 * Script: Feddlefew's basic plot outline is in place as the test for the dialog trees, as is text for interaction with the objects, and an alternate line to test the branching of the dialog tree system.  At this point, we just have the setup that brings Lemming Woman into Frontiersman's lair.  We need lines to distract Frontiersman (to get him to leave the room, so you can talk to Mecha Paul Bunion), to anger Frontiersman (leading to demise), and to anger Mecha Bunion (leading to your release, if you interacted with the chair, otherwise it will lead to death).  We also need text to display based on how far you got (if you angered Frontiersman and lost at the beginning, if you got Frontiersman to leave but angered Paul Bunian before you interacted with the chair, and finally if you managed to escape).
 * Walking animation for Lemming Woman: at this point, she only has a single frame for six directions.
+* Puzzle Dependency Chart for the first room.  The main puzzle is there, but we need to work in the dialog options, once the dialog is written.
 
 Not started, and needs to be done before release:  
 * Music. The first room is the steel trap, guarded by Mecha Paul Bunian, with Frontiersman interacting via a television set and a mounted camera.  Either wild west style music or futuristic music would work here.
