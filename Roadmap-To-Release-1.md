@@ -17,4 +17,4 @@ Would be great to have for R1, but can be saved for R2 if need be:
 
 Finished:  
 * Background art for the first room (including Mecha Bunion, keeping guard, as part of the background)
-* Engine framework in place for interacting with objects, walking around specified areas of a room (including behind objects), dialog trees
+* Engine framework in place for interacting with objects, walking around specified areas of a room (including behind objects), dialog trees, and changing rooms
