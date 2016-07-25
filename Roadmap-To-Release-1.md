@@ -10,12 +10,12 @@ The new forum should be coming in the next few days, so it's time to focus on ge
 * Code to play the music
 * Animation, or a comic strip style panel, that shows Mecha Bunyon swinging his axe at Lemming Woman, either in the chair, or with the chair on the ground (the latter will cut her ropes free)
 
-Would be great to have for R1, but can be saved for R2 if need be:  
+**Would be great to have for R1, but can be saved for R2 if need be:**  
 *The following are not trivial, so, while it would be preferable to have them at the first release, the release could be made without them.*  
 * Animations for talking.  We need animations for Lemming Woman, Mecha Bunion, and Frontiersman
 * Code for displaying the talking animations
 
-Finished:  
+**Finished:**  
 * Background art for the first room (including Mecha Bunion, keeping guard, as part of the background)
 * Engine framework in place for interacting with objects, walking around specified areas of a room (including behind objects), dialog trees, and changing rooms
 * Puzzle Dependency Chart for the first room.  Thanks to Feddlefew's excellent script, this is now finalized.
