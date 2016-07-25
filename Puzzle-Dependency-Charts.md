@@ -1,6 +1,6 @@
 # Room 1 (Steel Trap)
 
-Keep Frontiersman Monologuing -> Tip over chair while he's talking -> Insult Frontiersman -> Frontiersman Cuts Rope -> Escape chair
+![steel trap](https://cloud.githubusercontent.com/assets/782034/17095882/b5c1b0ec-5224-11e6-8bf3-b2b81c57193c.jpg)
 
 # Room 2 (Rubber Band Ball)
 
