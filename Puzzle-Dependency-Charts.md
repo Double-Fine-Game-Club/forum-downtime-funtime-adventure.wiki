@@ -1,6 +1,6 @@
 # Room 1 (Steel Trap)
 
-![steel trap](https://cloud.githubusercontent.com/assets/782034/17098107/b0fe16ae-522e-11e6-9f2f-6d3fa47ecdf3.jpg)
+![steel trap](https://cloud.githubusercontent.com/assets/782034/17099043/d55cfbf0-5233-11e6-8a8f-17e9f494ac41.jpg)
 
 # Room 2 (Saw Blades of Death)
 
