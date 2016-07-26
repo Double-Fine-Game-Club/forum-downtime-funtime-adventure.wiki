@@ -1,4 +1,4 @@
-The new forum should be coming in the next few days, so it's time to focus on getting the first room in a playable state for the first release.  A lot has been done already to work towards that goal, but there are still things that need to be done.
+The new forum is online now, so it's time to focus on getting the first room in a playable state for the first release.  A lot has been done already to work towards that goal, but there are still things that need to be done.
 
 **Partially finished, but still needs attention:**  
 * Script: Almost all of this is done now!  Feddlefew made an excellent script, that had indicators to the branches, so it was easy to plug into the system.  Now we just need text to display based on how far you got (if you angered Frontiersman and lost at the beginning, if you got Frontiersman to leave but angered Paul Bunyan before you interacted with the chair, and finally if you managed to escape).
