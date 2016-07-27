@@ -8,6 +8,7 @@ If anybody is keen on working on a particular aspect, please look through the [i
 * Jennifer McMurray (known on forums as JenniBee, Jenni and Jennifer)
 * Feddlefew
 * flesk (also known as fleskesvor)
+* Reid_Harris_Cooper (also known as reidhcooper)
 
 If you're not on here, feel free to add yourself!
 
