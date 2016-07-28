@@ -10,4 +10,8 @@ Mecha Paul Bunyan (secondary villain):
 ![Mecha Paul Bunyan](https://github.com/Double-Fine-Game-Club/forum-downtime-funtime-adventure-assets/blob/master/Artwork/JenniBee/MechaBunyan/MechaBunion.png)
 
 Background Art:  
-![Background art](https://github.com/Double-Fine-Game-Club/forum-downtime-funtime-adventure-assets/blob/master/Artwork/JenniBee/SteelTrapBackground/bg.jpg)
+Steel Trap (Room 1):  
+![Steel Trap](https://github.com/Double-Fine-Game-Club/forum-downtime-funtime-adventure-assets/blob/master/Artwork/JenniBee/SteelTrapBackground/bg.jpg)
+
+Concept art for the Sawmill (Room 2):
+![Sawmill](https://cloud.githubusercontent.com/assets/1570520/17160494/b3a993d6-53e8-11e6-8cc0-5068ef46c924.png)
