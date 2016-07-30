@@ -8,7 +8,7 @@ The new forum is online now, so it's time to focus on getting the first room in 
 * The dialog trees for Paul Bunyan: these are in the codebase, but there is no code yet in place to play them.
 
 **Not started, and needs to be done before release:**  
-* Music. The first room is the steel trap, guarded by Mecha Paul Bunyan, with Frontiersman interacting via a television set and a mounted camera.  Either wild west style music or futuristic music would work here.
+* Music. The first room is the steel trap, guarded by Mecha Paul Bunyan, with Frontiersman interacting via a television set and a mounted camera.  Either wild west style music or retro futuristic music would work here.
 * Code to play the music
 * Animation, or a comic strip style panel, that shows Mecha Bunyan swinging his axe at Lemming Woman, either in the chair, or with the chair on the ground (the latter will cut her ropes free)
 
@@ -21,3 +21,4 @@ The new forum is online now, so it's time to focus on getting the first room in 
 * Background art for the first room (including Mecha Bunyan, keeping guard, as part of the background)
 * Engine framework in place for interacting with objects, walking around specified areas of a room (including behind objects), dialog trees, and changing rooms
 * Puzzle Dependency Chart for the first room.  Thanks to Feddlefew's excellent script, this is now finalized.
+* Splash screens in the intro with title and a made with Godot logo, with music by reidhcooper
