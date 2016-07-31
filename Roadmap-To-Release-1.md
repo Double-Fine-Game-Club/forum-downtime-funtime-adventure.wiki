@@ -7,7 +7,7 @@ The new forum is online now, so it's time to focus on getting the first room in 
 * Music. Reidhcooper made music for the intro splashscreens that show the name of the game and the Godot logo.  Now we need music for the first room. It is the steel trap, guarded by Mecha Paul Bunyan, with Frontiersman interacting via a television set and a mounted camera.  Either wild west style music or retro futuristic music would work here.
 
 **Not started, and needs to be done before release:**  
-* Animation, or a comic strip style panel, that shows Mecha Bunyan swinging his axe at Lemming Woman, either in the chair, or with the chair on the ground (the latter will cut her ropes free)
+* Animation, or a comic strip style panel, that shows Mecha Bunyan swinging his axe at Lemming Woman, either in the chair, or with the chair on the ground
 
 **Would be great to have for R1, but can be saved for R2 if need be:**  
 *The following are not trivial, so, while it would be preferable to have them at the first release, the release could be made without them.*  
