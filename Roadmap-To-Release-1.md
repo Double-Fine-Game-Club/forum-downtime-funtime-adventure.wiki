@@ -1,9 +1,7 @@
 The new forum is online now, so it's time to focus on getting the first room in a playable state for the first release.  A lot has been done already to work towards that goal, but there are still things that need to be done.
 
 **Partially finished, but still needs attention:**  
-* Script: Almost all of this is done now!  All that's need now is writing for the final scene (a sum up of Lemming Woman triumphing over Frontiersman).
 * Walking animation for Lemming Woman: at this point, she only has a single frame for six directions.
-* Code to hook up the final dialog choice that leads to the good ending.
 * Music. Reidhcooper made music for the intro splashscreens that show the name of the game and the Godot logo.  Now we need music for the first room. It is the steel trap, guarded by Mecha Paul Bunyan, with Frontiersman interacting via a television set and a mounted camera.  Either wild west style music or retro futuristic music would work here.
 
 **Not started, and needs to be done before release:**  
@@ -15,6 +13,7 @@ The new forum is online now, so it's time to focus on getting the first room in 
 * Code for displaying the talking animations
 
 **Finished:**  
+* Script: All of this is done now, including the three endings (two bad and one good).
 * Background art for the first room (including Mecha Bunyan, keeping guard, as part of the background)
 * Engine framework in place for interacting with objects, walking around specified areas of a room (including behind objects), dialog trees, and changing rooms
 * Puzzle Dependency Chart for the first room.  Thanks to Feddlefew's excellent script, this is now finalized.
