@@ -16,11 +16,21 @@ When committing, please be descriptive in commit messages!
 
 
 # Licence Requirements
+''Please read and understand the licence terms. If you're not comfortable with this licencing, please avoid contributing directly to the project (by all means offer feedback and participate in discussion though!).''
 
-This game is licensed under [CC BY-NC](https://creativecommons.org/licenses/by-nc/3.0/). Please read and understand these. If you're not comfortable with this licencing, please avoid contributing directly to the project (by all means offer feedback and participate in discussion though!).
+The Lost Dev Team itself is MIT licenced, and all contributions are expected to be similarly licenced with two exceptions:
 
-*This means we will have to be doubly careful to avoid using externally sourced assets or code which have incompatible licences, and clearly label anything that that is sourced externally along with its own specific licence details.*
+*Third party dependencies
+*Otherwise protected/owned works
 
-We also make use of several assets and libraries sourced from outside our contributing community which use alternative licences which allow us to include them in the game and distribute them as a part of this source repository. Details of these can currently be found [here](../issues/12)
+#Third party dependencies
 
-*Portions of this document came from the Bad Golf Community Edition Wiki.  For a list of people who contributed to the text of the original document, please see the relevant [Revisions page](https://github.com/Double-Fine-Game-Club/bad-golf-community-edition/wiki/Contribution-Guidelines/_history).*
+Third party dependencies may be subject to their own licences. These will be indicated in commit messages and licence documentation (where should we pop that stuff?) included with their contribution to this repository.
+
+Please review the [[third party guidelines]] before contributing something you didn't make!
+
+#Otherwise protected/owned works
+
+Anything that is a derivative of existing works, or includes "intellectual property" owned by third parties (eg: stuff that might be considered "fan art") should be licenced under [https://creativecommons.org/licenses/by-nc/4.0/ CC BY-NC] for contribution.
+
+'''Note this doesn't mean that the project will automatically accept any contributions that aren't owned by contributors. Ideally permission, licence terms, etc. should be included in commit messages.'''
